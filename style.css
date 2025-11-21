@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=Cutive&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wdth,wght@1,75,900&display=swap');
+@import url('https://fonts.google.com/specimen/Abril+Fatface?query=abril&sidebar.open&selection.family=Abril+Fatface');
+
+:root{
+    --bg-color:#FFFFFFDF;
+    --text-color:#3b287a;
+    --h2-color:#3b287a;
+}
+
+body{
+    background:var(--bg-color) ;
+    color: var(--h2-color);
+    font-family: "Montserrat", sans-serif;
+    transition: background-color 1s, color 1s;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.maison{
+    width: 500px;
+}
+
+.toggle{
+    width: 45px;
+    position: absolute;
+    right: 0;
+    top: 0em;
+    cursor: pointer;
+}
+
+body.dark-mode{
+    --bg-color:#1e1a3b;
+    --text-color:#FFFFFFDF;
+    --h2-color:#FFFFFFDF;
+}
+
+.off-screen-menu {
+    background-color: rgb(34, 37, 49);
+    height: 100vh;
+    width: 100%;
+    max-width: 450px;
+    position: fixed;
+    top: 0%;
+    right: -450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 3rem;
+    transition: 1s ease;
+}
+.off-screen-menu.active {
+    right: 0%;
+}
+
+nav1 {
+    padding: 1rem;
+    display: flex;
+    background-color: rgb(34, 37, 49);
+}
+
+.ham-menu {
+    height: 50px;
+    width: 50px;
+    margin-left: auto;
+    position: relative;
+}
+
+.ham-menu span {
+    height: 5px;
+    width: 100%;
+    background-color: #6f86FF;
+    border-radius: 25px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: 0.3s ease;
+}
+
+.ham-menu span:nth-child(1) {
+    top: 25%;
+}
+
+.ham-menu span:nth-child(2) {
+    top: 50%;
+}
+
+.ham-menu span:nth-child(3) {
+    top: 75%;
+}
+
+.ham-menu span:nth-child(1) {
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+}
+.ham-menu span:nth-child(2) {
+    opacity: 0;
+}
+.ham-menu span:nth-child(3) {
+    top: 50%;
+    transform: translate(-50%, 50%) rotate(-45deg);
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat';
+    font-family: 'Abril Fateface';
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* tete de page */
+
+header.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header.header img {
+    width: 250px;
+}
+section.top-page {
+    background: url("Images/Fond\ Ecran.jpg");
+    background-size: cover;
+    height: 80vh;
+    padding: 40px;
+}
+
+/* page de bienvenue ( landing page ) */
+
+.landing-page {
+    padding: 35px 70px;
+}
+
+.big-title {
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 90px;
+    font-family: 'Abril Fateface';
+    font-weight: 100;
+    width: 25%;
+}
+
+.scroll-down {
+    color: whitesmoke;
+    text-decoration: none;
+    position: absolute;
+    bottom: 250px;
+}
+
+/* menu de naviguation */
+
+nav.nav {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 400px;
+    margin-left: 30px;
+}
+
+nav.nav li a {
+    color: aliceblue;
+    text-decoration: none;
+}
+
+/* services */
+
+.services {
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 25px;
+    margin: 70px;
+
+}
+
+.sercice-item {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.service.details {
+    font-weight: 600;
+    width: 150px;
+    text-align: center;
+}
+
+/* best sells */
+
+.section-title {
+    font-size: 60px;
+    font-family: 'Abril Fatface';
+    font-weight: 100;
+    position: relative;
+}
+
+.section-title::before {
+    content: "";
+    position: absolute;
+    background-color: rgb(107, 3, 3);
+    width: 50px;
+    height: 8px;
+    bottom: 0;
+}
+
+.best-items {
+    margin: 70px;
+}
+
+.best-films {
+    background-color: rgb(142, 99, 99);
+    min-height: 350px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.film-box {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+   
+}
+
+.no-grid {
+    min-width: 300px;
+    height: 500px;
+    flex: 1;
+}
+
+.film1 {
+    background-image: url("Images/Film\ 1.jpg");
+}
+
+.film2 {
+    background-image: url("Images/Film\ 2BB");
+}
+
+.film3 {
+    background-image: url("Images/END");
+}
+
+.film-details {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #FFFFFFDF;
+    padding: 9px 20px;
+}
+
+.film-name {
+    font-size: 22px;
+    font-weight: 750;
+}
+
+.film-sortie {
+    color: lightcoral;
+    font-weight: 800;
+    font-size: 17px;
+}
+
+/* les personnages */
+
+.all-personnages {
+    margin: 100px;
+}
+
+.personage-grid {
+    display: grid;
+    min-height: 150vh;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 400px);
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+.personage-grid1 {
+    background-image: url("Images/1.webp");
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    grid-column: 1/3;
+    grid-row: 1/3;
+}
+
+.personage-grid2 {
+    background-image: url("Images/2.jpg");
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    grid-column: 3/5;
+}
+
+.personage-grid3 {
+    background-image: url("Images/3.jpg");
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    grid-column: 3/5;
+}
+
+.personage-grid4 {
+    background-image: url("Images/endgame\ perso");
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    grid-column: 1;
+    grid-row: 3/5;
+}
+
+.personage-grid5 {
+    background-image: url("Images/thanos");
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    grid-column: 2/4;
+    grid-row: 3/5;
+}
+
+.personage-grid6 {
+    background-image: url("Images/Captain");
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    grid-column: 4;
+    grid-row: 3/5;
+}
+
+/* pied de page */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 150px;
+    font-weight: 600;
+}
+
+/* responsive format téléphone */
+
+.presentation-contenu {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.bloc-1 {
+    width: 50%;
+    height: 100px;
+}
+
+
+.presentation-contenu {
+    display: flex;
+    flex-wrap: wrap;
+}
+.bloc-1 {
+   width: 50%;
+   height: 100px;
+}
+
+@media screen and (max-width: 800px) {
+    .bloc-1 {
+     width: 100%;
+    }
+}
+
+.presentation-contenu {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.bloc-1 {
+    width: 50%;
+    height: 100px;
+}
+
+@media screen and (max-width: 1100px) {
+    .bloc-1 {
+        width: 70%;
+    }
+}
+@media screen and (max-width: 800px) {
+    .bloc-1 {
+        width: 100%;
+    }
+}
+
+.bloc-1 {
+    width: 50%;
+    height: 100px;
+}
+
+.bloc-2 {
+    width: 50%;
+    height: 100px;
+}
+
+@media screen and (max-width: 800px) {
+    .bloc-1 {
+        width: 70%;
+    }
+.bloc-2 {
+    width: 30%;
+    }
+}
